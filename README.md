@@ -12,6 +12,8 @@ Trance in LMMS: 138 BPM, A minor (Am, F, C, G).
 
 You only need two windows: the **Song-Editor** on the left and the **Beat+Bassline Editor** on the right (newer versions call it the Pattern Editor). Close the others.
 
+**Looking for the space game soundtrack?** It has its own page: [`space-game/`](space-game/README.md), seven looping tracks with audio files ready for the game.
+
 ## Five changes to try, easiest first
 
 1. **Mute a part.** Click the green light beside Lead, Pluck or Bass.
@@ -50,10 +52,6 @@ To rearrange it, drag blocks. **Ctrl+drag** copies one. Drag the right edge of a
 | 113-120 | Build | Snare and riser again |
 | 121-152 | Drop 2 | The hook, then the hook in harmony, then the second theme |
 | 153-168 | Outro | Beat and bass, then only the kick |
-
-## Space game soundtrack
-
-Seven looping tracks for a spaceship game are in [`space-game/`](space-game/README.md), as LMMS projects and as audio files ready to drop into the game.
 
 ## MIDI
 
