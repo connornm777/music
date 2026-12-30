@@ -51,6 +51,10 @@ To rearrange it, drag blocks. **Ctrl+drag** copies one. Drag the right edge of a
 | 121-152 | Drop 2 | The hook, then the hook in harmony, then the second theme |
 | 153-168 | Outro | Beat and bass, then only the kick |
 
+## Space game soundtrack
+
+Seven looping tracks for a spaceship game are in [`space-game/`](space-game/README.md), as LMMS projects and as audio files ready to drop into the game.
+
 ## MIDI
 
 `midi/` has each part as a four-bar file for use in any music program. MIDI holds notes only, so you choose the sounds after importing.
