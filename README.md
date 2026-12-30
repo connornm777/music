@@ -34,6 +34,23 @@ You only need two windows: the **Song-Editor** on the left and the **Beat+Bassli
 
 To rearrange it, drag blocks. **Ctrl+drag** copies one. Drag the right edge of a drum block to repeat it for longer.
 
+## The extended version
+
+`3-extended-song.mmp` grows the same track to 4:52, with a second theme, new chords, a lead harmony, builds and drum fills.
+
+| Bars | Section | What plays |
+|---|---|---|
+| 1-16 | Intro | Kick, then the full beat |
+| 17-48 | Groove | Bass, ride cymbal, then the pluck opening up |
+| 49-64 | Breakdown 1 | Chords and deep bass, then the hook |
+| 65-72 | Build | Snare speeds up under a noise riser |
+| 73-88 | Drop 1 | The hook and its answer, with chord stabs |
+| 89-96 | Breather | Beat, bass and pluck |
+| 97-112 | Breakdown 2 | New chords (F, G, Em, Am) and the second theme |
+| 113-120 | Build | Snare and riser again |
+| 121-152 | Drop 2 | The hook, then the hook in harmony, then the second theme |
+| 153-168 | Outro | Beat and bass, then only the kick |
+
 ## MIDI
 
 `midi/` has each part as a four-bar file for use in any music program. MIDI holds notes only, so you choose the sounds after importing.
