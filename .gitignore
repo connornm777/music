@@ -1,0 +1,7 @@
+# Rendered audio stays out of git
+*.wav
+*.mp3
+*.ogg
+*.flac
+# LMMS backups
+*.bak
