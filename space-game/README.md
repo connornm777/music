@@ -1,6 +1,6 @@
 # Space game soundtrack
 
-Eight tracks, each made to loop forever without a gap. The files to put in the game are in [`loops/`](loops). The `.mmp` files here are the LMMS projects they came from.
+Nine tracks, each made to loop forever without a gap. The files to put in the game are in [`loops/`](loops). The `.mmp` files here are the LMMS projects they came from.
 
 | Track | Use it for | Length | What you hear |
 |---|---|---|---|
@@ -12,14 +12,15 @@ Eight tracks, each made to loop forever without a gap. The files to put in the g
 | `6-boss-mothership` | Mothership boss | 2:40 | Organ, war drums, low horns and choir; the harmony keeps circling and never settles |
 | `7-boss-flying-saucers` | Flying saucer boss | 2:08 | A swinging B-movie beat with a theremin tune |
 | `8-boss-black-hole-monster` | Tentacle black hole monster boss | 2:29 | The black hole level woken up: the falling tones return, the clock now speeds up, and tentacles slither from side to side over a lurching beat, growls and roars |
+| `9-bug-planet` | Bug planet levels | 2:17 | A proud military march with brass, snares and choir, on a desert world where something keeps skittering; halfway through, the swarm takes over |
 
-One short tune, "the call", turns up in all eight: gentle in open space, stretched out near the black hole, hostile at the gun base, enormous on the mothership, wobbly for the saucers, hungry for the monster. It makes the game sound like one place.
+One short tune, "the call", turns up in all nine: gentle in open space, stretched out near the black hole, hostile at the gun base, enormous on the mothership, wobbly for the saucers, hungry for the monster, and on parade against the bugs. It makes the game sound like one place.
 
 ## Using them in the game
 
 - The loops are OGG Vorbis, stereo, 44.1 kHz. Turn on looping for the music in your engine and loop the **whole file**.
 - The ends are already joined up, so don't add a fade.
-- The four level tracks are at -18 LUFS and the four bosses at -16, so bosses come in slightly louder.
+- The five level tracks are at -18 LUFS and the four bosses at -16, so bosses come in slightly louder.
 
 ## Changing them in LMMS
 
