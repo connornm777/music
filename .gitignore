@@ -3,5 +3,7 @@
 *.mp3
 *.ogg
 *.flac
+# ...except the finished game music loops
+!space-game/loops/*.ogg
 # LMMS backups
 *.bak
