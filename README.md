@@ -12,6 +12,8 @@ Trance in LMMS: 138 BPM, A minor (Am, F, C, G).
 
 You only need two windows: the **Song-Editor** on the left and the **Beat+Bassline Editor** on the right (newer versions call it the Pattern Editor). Close the others.
 
+**Newest song:** [Northern Lights](docs/northern-lights.md) (`5-northern-lights.mmp`), uplifting trance at 142 BPM with a piano breakdown.
+
 ## Five changes to try, easiest first
 
 1. **Mute a part.** Click the green light beside Lead, Pluck or Bass.
