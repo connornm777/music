@@ -20,6 +20,8 @@ You only need two windows: the **Song-Editor** on the left and the **Beat+Bassli
 4. **Change the tune.** Double-click the green Lead block to open its notes. Drag a note to move it, click an empty spot to add one, right-click to delete one. A, B, C, D, E, F and G (the white keys) all fit.
 5. **Change a sound.** Click the name Pluck or Lead, open the second tab (the small envelope shape), and turn the FREQ knob under FILTER. Lower is darker, higher is brighter.
 
+**Newest song:** [Northern Lights](docs/northern-lights.md) (`5-northern-lights.mmp`), uplifting trance at 142 BPM with a piano breakdown.
+
 ## Then the full song
 
 `2-full-song.mmp` uses the same parts laid out as a 1:51 track. Scroll right, or lower the zoom, to see it all.
